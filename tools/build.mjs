@@ -20,7 +20,9 @@ const pages = {
   'brand.html': { title: 'Brand assets — Optional Salad', desc: 'The Optional Salad logo, colours and typeface, ready to download.', nav: '' },
   '404.html': { title: 'Page not found — Optional Salad', desc: 'This page does not exist.', nav: '' },
   'sonicroomslive/guide.html': { title: 'How to use Sonic Rooms Live — the guide', desc: 'Getting started, Solo, playing and recording with your band, the library, mixing, keyboard shortcuts and help: the Sonic Rooms Live guide.', nav: '/sonicroomslive' },
-  'sonicroomslive/index.html': { title: 'Sonic Rooms Live — rehearse together, wherever you are', desc: 'Sonic Rooms Live is a band rehearsal room and multitrack recorder: play live over the internet, record every take, and everyone keeps every part. Coming soon for Windows.', nav: '/sonicroomslive' },
+  'sonicroomslive/phone-guide.html': { title: 'Recording with the Sonic Rooms Live phone app — the guide', desc: 'Where to put the phone, checking the level, recording a whole band session and getting it to the laptop: the Sonic Rooms Live phone app guide.', nav: '/sonicroomslive' },
+  'sonicroomslive/privacy.html': { title: 'Sonic Rooms Live privacy policy — Optional Salad', desc: 'How Sonic Rooms Live handles your data. We never receive your music.', nav: '/sonicroomslive' },
+  'sonicroomslive/index.html': { title: 'Sonic Rooms Live — rehearse together, wherever you are', desc: 'Sonic Rooms Live is a band rehearsal room and multitrack recorder: play live over the internet, record every take, and everyone keeps every part. Coming soon for Windows, with a phone recorder to follow.', nav: '/sonicroomslive' },
   'dowedontwe/index.html': { title: 'DoWeDontWe — decide things together', desc: 'DoWeDontWe is a calm app for deciding things together — holidays, gifts, playlists and days out. Coming soon to Android and iPhone.', nav: '/dowedontwe' },
   'dowedontwe/privacy.html': { title: 'DoWeDontWe privacy policy — Optional Salad', desc: 'How DoWeDontWe handles your data.', nav: '/dowedontwe' },
   'dowedontwe/guide.html': { title: 'How to use DoWeDontWe — the full guide', desc: 'Every DoWeDontWe room type and feature, step by step — read it on your computer while you use the app.', nav: '/dowedontwe' },
@@ -110,6 +112,7 @@ ${body.replace(/\s+$/, '')}
       <a href="/dowedontwe/delete-account">Delete your account</a>
       <a href="/sonicroomslive">Sonic Rooms Live</a>
       <a href="/sonicroomslive/guide">Sonic Rooms Live guide</a>
+      <a href="/sonicroomslive/privacy">Sonic Rooms Live privacy</a>
       <a href="/brand">Brand assets</a>
     </nav>
   </footer>
