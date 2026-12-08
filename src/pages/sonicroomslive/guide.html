@@ -12,6 +12,8 @@
           <li><a href="#playing-with-your-band">Playing with your band</a></li>
           <li><a href="#recording-a-take-together">Recording a take together</a></li>
           <li><a href="#drums">Drums</a></li>
+          <li><a href="#midi-clock">MIDI clock</a></li>
+          <li><a href="#foot-switch-and-controllers">Foot-switch and controllers</a></li>
           <li><a href="#harmonies">Harmonies</a></li>
           <li><a href="#two-mics-in-one-room">Two mics in one room</a></li>
           <li><a href="#the-library">The library</a></li>
@@ -84,6 +86,26 @@
         <li>In a band, a saved drum part goes to everyone in the room, and each computer plays it on its own kit: the same drums for all, with nothing heavy sent. If two people change it, the last one saved wins. Anyone who missed it gets it when they next join.</li>
       </ul>
 
+      <h2 id="midi-clock">MIDI clock</h2>
+      <p>Drum machines, synths, sequencers and loopers can follow the band's tempo through MIDI clock.</p>
+      <ul>
+        <li>Plug the gear in (USB, or a MIDI interface), then in <strong>Settings › You</strong> choose it under <strong>MIDI clock out</strong>.</li>
+        <li>It gets 24 pulses a beat, on the same beats as the metronome: at the take's tempo, or following the band's tempo as played when the drums follow it. While nothing's playing the clock runs on at the metronome's tempo, so the gear shows it.</li>
+        <li><strong>Start and stop with the take</strong> (on to begin with) starts the gear as the take reaches bar 1, stops it when the take stops, and tells it where to pick up when you play from part-way through or go round a loop. Off: just the tempo.</li>
+        <li>On the gear, set it to follow external MIDI clock (often called <strong>Sync: External</strong>, <strong>Clock In</strong> or <strong>MIDI Clock Receive</strong>).</li>
+        <li>If the gear sounds a little ahead of or behind the band, set <strong>MIDI clock offset</strong>: a few milliseconds later (+) or earlier (-).</li>
+        <li>Each computer sends to its own gear, so the internet delay between bandmates doesn't affect it.</li>
+        <li><strong>Following a drum machine instead:</strong> choose it under <strong>MIDI in</strong>. With <strong>Play and stop when it does</strong> on, its Start plays the take from the top, Stop stops it, and moving its song position moves the playhead. Settings shows its tempo as it comes in; <strong>Use this tempo</strong> gives the take that tempo (the click, the bars and drums made from then on).</li>
+      </ul>
+
+      <h2 id="foot-switch-and-controllers">Foot-switch and controllers</h2>
+      <p>Start, stop and record with your feet, hands on your instrument.</p>
+      <ul>
+        <li>A <strong>USB foot-switch that types keys</strong> works already: set it to Space (play or stop), R (record), Home (back to the start), L (loop), M (add a section) or T (talk, while held). See <strong>Keyboard shortcuts</strong>.</li>
+        <li>A <strong>MIDI foot-switch or controller</strong>: choose it under <strong>MIDI in</strong> in <strong>Settings › You</strong>, then under <strong>Foot-switch or controller</strong> press <strong>Learn</strong> beside an action and press the pedal or button. It remembers it. Pedals that send a note, a controller (like a sustain pedal) or a program change all work. <strong>Talk</strong> works while it's held down; × forgets one.</li>
+        <li>The actions: play or stop, record, back to the start, loop on or off, metronome on or off, add a section, previous and next section, undo, and talk.</li>
+      </ul>
+
       <h2 id="harmonies">Harmonies</h2>
       <p>Working out who sings what? With premium, <strong>Harmonies…</strong> on a sung part writes a part for each harmony singer.</p>
       <ul>
@@ -154,6 +176,7 @@
         <li><strong>Score</strong> (beside Chords) shows the selected channel's score in the whole window, as <strong>Show the score</strong> does; it's greyed until a part has notes (a MIDI part, or words and tune heard from a recording).</li>
         <li>The bar at the top (play, record, the clock, the views) is the same in every view. What only some views use is in its <strong>•••</strong> menu: zoom in to the loop, add a section, notes on the take, bounce the mix, export stems, pop out the view and start a new track (greyed when they don't apply).</li>
         <li><strong>Bounce the mix</strong> makes one file as you hear it; <strong>Export stems</strong> makes one file per channel. Both go in the track's Exports folder.</li>
+        <li><strong>Export for Logic or another studio app…</strong> (in <strong>•••</strong>, or on anything in the <strong>Library</strong>: the band or you at the top, a project, session, track or take) puts every take under it into one zip, in the library's folders: each take's stems (a WAV a channel, named by channel and player, all starting at 0:00) and a MIDI file with its tempo (as played, if the band's tempo drifts), its time signature, its sections as markers and any parts with notes (MIDI parts, sung tunes, drum parts). Choose stems <strong>as you've mixed them</strong> (EQ, dynamics and level) or <strong>as recorded</strong> (to mix from scratch). A read-me in the zip says how to bring it into Logic, GarageBand, Ableton, Cubase or Reaper: import the MIDI file first (its tempo), then drop the WAVs in at bar 1.</li>
         <li>Any panel can pop out into a window of its own, onto another screen. The <strong>Windows</strong> menu brings them back.</li>
       </ul>
 
