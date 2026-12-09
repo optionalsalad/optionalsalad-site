@@ -46,6 +46,7 @@
           <li><a href="#recording-a-take-together">Recording a take together</a></li>
           <li><a href="#drums">Drums</a></li>
           <li><a href="#midi-clock">MIDI clock</a></li>
+          <li><a href="#midi-keyboard">MIDI keyboard</a></li>
           <li><a href="#foot-switch-and-controllers">Foot-switch and controllers</a></li>
           <li><a href="#setlists">Setlists</a></li>
           <li><a href="#harmonies">Harmonies</a></li>
@@ -131,6 +132,16 @@
         <li>If the gear sounds a little ahead of or behind the band, set <strong>MIDI clock offset</strong>: a few milliseconds later (+) or earlier (-).</li>
         <li>Each computer sends to its own gear, so the internet delay between bandmates doesn't affect it.</li>
         <li><strong>Following a drum machine instead:</strong> choose it under <strong>MIDI in</strong>. With <strong>Play and stop when it does</strong> on, its Start plays the take from the top, Stop stops it, and moving its song position moves the playhead. Settings shows its tempo as it comes in; <strong>Use this tempo</strong> gives the take that tempo (the click, the bars and drums made from then on).</li>
+      </ul>
+
+      <h2 id="midi-keyboard">MIDI keyboard</h2>
+      <p>Play a part on a keyboard and it records as notes, played on an instrument.</p>
+      <ul>
+        <li>Plug the keyboard in (USB, or a MIDI interface). On a channel, set the input to <strong>MIDI keyboard</strong> (its input box in the mixer, or <strong>Input</strong> in the Channel tab). The first keyboard plugged in is chosen for you; another one is in <strong>Settings › You › MIDI in</strong>.</li>
+        <li>Choose its <strong>Instrument</strong> in the Channel tab (piano, organ, strings, bass, any of the 128). Arm the channel (<strong>R</strong>) and you hear the keyboard on it as you play, even a silent controller keyboard.</li>
+        <li>Press Record and play along. When you stop, your notes become the channel's part: placed where you played them against the take, with the sustain pedal held as you held it. It plays like any channel, and its score, chords and harmonies work as for a MIDI part.</li>
+        <li>Change the instrument afterwards and the part is played again on the new one. Record it again and the one before is kept (Undo brings it back).</li>
+        <li>In Solo for now, one keyboard channel at a time. Punch-in is for audio channels.</li>
       </ul>
 
       <h2 id="foot-switch-and-controllers">Foot-switch and controllers</h2>
