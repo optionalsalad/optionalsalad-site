@@ -105,11 +105,12 @@
       <h2 id="plug-ins">Plug-ins</h2>
       <p>Use the VST3 effects you already have (amp sims, compressors, reverbs, delays) on any channel. Windows for now.</p>
       <ul>
-        <li>On a channel, <strong>⋮ › Plug-ins…</strong> (or <strong>Sound › Plug-ins…</strong> in the Channel tab). <strong>Add a plug-in</strong> lists the VST3 effects installed on the computer (the usual place is C:Program FilesCommon FilesVST3); <strong>Look in another folder</strong> if yours are elsewhere. Up to four on a channel, in order.</li>
+        <li>On a channel, <strong>⋮ › Plug-ins…</strong> (or <strong>Sound › Plug-ins…</strong> in the Channel tab). <strong>Add a plug-in</strong> lists the VST3 effects installed on the computer (the usual place is C:\Program Files\Common Files\VST3); <strong>Look in another folder</strong> if yours are elsewhere. Up to four on a channel, in order.</li>
         <li><strong>Open</strong> shows the plug-in's own window. One with no window of its own shows its settings as sliders instead. Changes are heard at once and kept with the take.</li>
         <li>The switch turns one off without losing its settings; ↑ moves it earlier; × takes it off.</li>
         <li>They're on the channel's playback, and on your playing while the channel is armed (or, in a band room, on your own channel): play through an amp sim and hear it, and the band hears it too. The recording itself stays clean, so you can change the sound later.</li>
-        <li>Each computer plays its own plug-ins: a bandmate without that plug-in hears the channel without it. Mixdowns and studio exports are made without plug-ins for now.</li>
+        <li><strong>Bounce the mix</strong>, <strong>Export stems</strong> and the export for studio apps go through them too, as you hear them, with a delay or reverb left to ring out at the end. A channel through plug-ins makes a stereo stem. (Stems for a studio app <strong>as recorded</strong> leave them out, like the EQ.)</li>
+        <li>Each computer plays its own plug-ins: a bandmate without that plug-in hears the channel without it.</li>
       </ul>
 
       <h2 id="midi-keyboard">MIDI keyboard</h2>
@@ -211,7 +212,7 @@
         <li><strong>Score</strong> (beside Chords) shows the selected channel's score in the whole window, as <strong>Show the score</strong> does; it's greyed until a part has notes (a MIDI part, or words and tune heard from a recording).</li>
         <li>The bar at the top (play, record, the clock, the views) is the same in every view. What only some views use is in its <strong>•••</strong> menu: zoom in to the loop, add a section, notes on the take, bounce the mix, export stems, pop out the view and start a new track (greyed when they don't apply).</li>
         <li><strong>Bounce the mix</strong> makes one file as you hear it; <strong>Export stems</strong> makes one file per channel. Both go in the track's Exports folder.</li>
-        <li><strong>Export for Logic or another studio app…</strong> (in <strong>•••</strong>, or on anything in the <strong>Library</strong>: the band or you at the top, a project, session, track or take) puts every take under it into one zip, in the library's folders: each take's stems (a WAV a channel, named by channel and player, all starting at 0:00) and a MIDI file with its tempo (as played, if the band's tempo drifts), its time signature, its sections as markers and any parts with notes (MIDI parts, sung tunes, drum parts). Choose stems <strong>as you've mixed them</strong> (EQ, dynamics and level) or <strong>as recorded</strong> (to mix from scratch). A read-me in the zip says how to bring it into Logic, GarageBand, Ableton, Cubase or Reaper: import the MIDI file first (its tempo), then drop the WAVs in at bar 1.</li>
+        <li><strong>Export for Logic or another studio app…</strong> (in <strong>•••</strong>, or on anything in the <strong>Library</strong>: the band or you at the top, a project, session, track or take) puts every take under it into one zip, in the library's folders: each take's stems (a WAV a channel, named by channel and player, all starting at 0:00) and a MIDI file with its tempo (as played, if the band's tempo drifts), its time signature, its sections as markers and any parts with notes (MIDI parts, sung tunes, drum parts). Choose stems <strong>as you've mixed them</strong> (EQ, dynamics, level and plug-ins) or <strong>as recorded</strong> (to mix from scratch). A read-me in the zip says how to bring it into Logic, GarageBand, Ableton, Cubase or Reaper: import the MIDI file first (its tempo), then drop the WAVs in at bar 1.</li>
         <li>Any panel can pop out into a window of its own, onto another screen. The <strong>Windows</strong> menu brings them back.</li>
       </ul>
 
