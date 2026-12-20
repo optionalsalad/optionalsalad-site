@@ -1,0 +1,172 @@
+    <div class="narrow guide">
+      <p class="eyebrow">Saladcaster · guide</p>
+      <h1>How to use Saladcaster</h1>
+      <p class="meta">Everything in the app, step by step. Saladcaster is for Windows.</p>
+
+      <nav class="guide-toc" aria-label="Contents">
+        <p><strong>Contents</strong></p>
+        <ol>
+          <li><a href="#getting-started">Getting started</a></li>
+          <li><a href="#packs">Packs</a></li>
+          <li><a href="#a-packs-page">A pack's page</a></li>
+          <li><a href="#reading-a-forecast">Reading a forecast</a></li>
+          <li><a href="#the-honest-record">The honest record</a></li>
+          <li><a href="#your-own-calls">Your own calls</a></li>
+          <li><a href="#the-ai-helper">The AI helper</a></li>
+          <li><a href="#build-your-own-pack">Build your own pack</a></li>
+          <li><a href="#watch-a-topic">Watch a topic</a></li>
+          <li><a href="#free-accounts-some-packs-use">Free accounts some packs use</a></li>
+          <li><a href="#running-every-day">Running every day</a></li>
+          <li><a href="#settings">Settings</a></li>
+          <li><a href="#updates">Updates</a></li>
+          <li><a href="#help">Help</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="getting-started">Getting started</h2>
+      <ol>
+        <li>Install Saladcaster and open it. There's no account to make.</li>
+        <li>Open the <strong>Pack library</strong> (bottom left) and install the packs you want. Each one is a small
+          download, checked against Optional Salad's signature before it's installed.</li>
+        <li>Open a pack and look at <strong>Sources and settings</strong>: some packs ask for your town or region,
+          so the forecast is for where you live.</li>
+        <li>Press <strong>Run all packs</strong> (bottom left), or <strong>Run this pack</strong> on a pack's page.
+          The first run downloads each pack's history, so it can take a few minutes. A progress line shows what
+          it's doing.</li>
+      </ol>
+      <p>After that, Saladcaster can run by itself every morning (see <a href="#running-every-day">Running every day</a>).</p>
+
+      <h2 id="packs">Packs</h2>
+      <p>Each pack forecasts one kind of thing, such as tomorrow's energy prices or tonight's frost. Packs are grouped
+        in folders down the left: Sport, Home, Travel, Money, Work and You. The number by a pack is how many of its
+        forecasts are waiting for their answer.</p>
+      <ul>
+        <li><strong>Public packs</strong> forecast things everyone can check, from official or open data.</li>
+        <li><strong>Personal packs</strong> forecast your own things: your shares, your trips, your own predictions.
+          Some start switched off until you turn them on.</li>
+        <li><strong>Switching off</strong> a pack stops new forecasts but keeps its record. <strong>Removing</strong>
+          one deletes its code and still keeps its record.</li>
+        <li>The library also shows what's planned, and what we've left out on purpose, and why.</li>
+      </ul>
+
+      <h2 id="a-packs-page">A pack's page</h2>
+      <p>Every pack has four tabs.</p>
+      <h3>Today</h3>
+      <p>What the pack saw this morning: the latest figures as cards, each with how it moved and a small line of
+        recent values, what it locked and scored, and (with the AI helper on) the news it read, with a link to every
+        original. Use the arrows to look back over the last 30 days. Today is information, never a forecast, and
+        each day's view is locked too, so nobody can claim afterwards that a pack "saw it coming".</p>
+      <h3>Forecasts</h3>
+      <p>The forecasts waiting for their answer, soonest first. Press <strong>Why?</strong> on any of them for how it
+        was made, the figures it used, and <strong>what would change it</strong>.</p>
+      <h3>Track record</h3>
+      <p>How the pack is doing. At the top: how it did when tested on years of history before it went live
+        (simulated, and always labelled so). Below: the live record, scored forecast by forecast, against a simple
+        guess. Until 50 forecasts are scored it says "too early to judge".</p>
+      <h3>Sources and settings</h3>
+      <p>Every source the pack reads, whether it worked on the last run, and the pack's own settings, such as your
+        town, region, or a free account it can use, and the button to export proof of its record.</p>
+
+      <h2 id="reading-a-forecast">Reading a forecast</h2>
+      <ul>
+        <li><strong>A range</strong>, such as "8 times in 10: 18.9% to 28.5%", is a band that should catch the real
+          answer about 8 times in 10. So about 1 time in 5 the answer lands outside it. That's expected, and the
+          track record checks it's about right.</li>
+        <li><strong>A chance</strong>, such as "15% chance higher", is shown as a bar. Its colour says nothing about
+          good or bad news: a likely price rise isn't good, a likely pay rise is, and the app can't know which you
+          want. (Football keeps green for the home side and coral for the away side.)</li>
+        <li><strong>Judged against a simple guess.</strong> Each pack names its baseline: "same as yesterday", the
+          climate for the time of year, a coin flip, or how often the home side usually wins. Beating it is the point.</li>
+        <li><strong>Not advice.</strong> Money packs are research, never "buy" or "sell". Sport packs show no odds
+          before full time and never link to betting sites.</li>
+      </ul>
+
+      <h2 id="the-honest-record">The honest record</h2>
+      <ul>
+        <li><strong>Locked.</strong> Every forecast and result goes into a log where each entry carries the
+          fingerprint of the one before it. If anything were changed or removed, the check would fail. You can
+          check it yourself on <strong>The log</strong> page.</li>
+        <li><strong>Timestamped.</strong> Once a day, a fingerprint of the log is stamped with OpenTimestamps
+          (anchored to the Bitcoin blockchain). It proves the log was in that state on that day. Only the
+          fingerprint is sent, never the forecasts.</li>
+        <li><strong>Skips are kept too.</strong> If a day is missed or the data was out of date, that's written down,
+          never filled in afterwards.</li>
+        <li><strong>Export proof.</strong> On a pack's Sources and settings tab, <strong>Export proof of this record</strong>
+          saves a zip with the log, the timestamps and a short checker anyone can run.</li>
+        <li><strong>Simulated and live never mix.</strong> Test results are labelled as simulated and never go in the
+          log.</li>
+      </ul>
+
+      <h2 id="your-own-calls">Your own calls</h2>
+      <p>On some packs (football, energy and the Bank of England) each forecast has a <strong>Your call</strong>
+        bar. Set your own chance or figure before the deadline and it's locked just like the app's. Once scored, the
+        pack's page shows your record next to the app's.</p>
+
+      <h2 id="the-ai-helper">The AI helper</h2>
+      <p>An optional helper that runs on your computer, not in the cloud. It reads the news and official statements a
+        pack follows, summarises each one and says whether it reads it as pushing things up, down or neither. Every
+        summary is checked against the original, and dropped if it says something the original doesn't.</p>
+      <ul>
+        <li><strong>Setting it up:</strong> Settings has a card that does it for you. It downloads the official
+          installer from Ollama (checking it's genuinely signed by Ollama Inc. before opening it), picks a model to
+          suit your computer's memory, downloads it with a progress bar and switches the helper on.</li>
+        <li><strong>Shadow mode:</strong> the helper never changes a forecast. What it concludes is shown and
+          recorded, so its own record builds up over time.</li>
+      </ul>
+
+      <h2 id="build-your-own-pack">Build your own pack</h2>
+      <p>In the Pack library, <strong>Build your own pack</strong> forecasts any number you can get regularly: your
+        electricity use, your business's weekly sales, your monthly spending from a bank export, a public statistic.</p>
+      <ol>
+        <li>Describe it (optional): the AI helper can fill in the form from your description.</li>
+        <li>Choose the template: what it measures, its unit, how often (daily, weekly or monthly), and whether to
+          forecast the next value with a band or the chance it's above a line you choose.</li>
+        <li>Give it readings: type them in, drop in a spreadsheet (.csv), point it at a public link, or press
+          <strong>Find a source for me</strong> to search official statistics for a match.</li>
+        <li>Preview a sample, then build it. Only forecasts made after it's built are scored.</li>
+      </ol>
+
+      <h2 id="watch-a-topic">Watch a topic</h2>
+      <p>A research radar you set up yourself, for something like a software upgrade at work. Describe the project;
+        the app suggests search phrases (made only from your own words) and sources, such as a product's user forum.
+        You can add any public forum or news feed, and drop documents such as release notes into the watch's
+        folder: they're read on your computer only.</p>
+      <p>Each run reads recent threads and turns each into an issue: what broke, where, whether a fix was posted and
+        what to test. Mark each one tested and fine, hit it, or not relevant, and the checklist shows how many you
+        actually hit. Only your search words leave your computer.</p>
+
+      <h2 id="free-accounts-some-packs-use">Free accounts some packs use</h2>
+      <p>A few personal packs need a free account with a data provider, under your own name, for your personal use.
+        You sign up on the provider's own website; Saladcaster never signs anyone up.</p>
+      <ul>
+        <li><strong>Stocks and shares:</strong> a free Tiingo key for US shares, and a free Alpha Vantage key for
+          London shares. Type London shares with .L on the end (RR.L for Rolls-Royce). A ticker listed in both places
+          asks which you mean.</li>
+        <li><strong>Fuel prices</strong> can use a free US Energy Information Administration key for oil prices
+          (optional).</li>
+      </ul>
+      <p>Keys are kept on your computer, locked with Windows' own protection for your user account, and only ever
+        sent to the provider they belong to.</p>
+
+      <h2 id="running-every-day">Running every day</h2>
+      <p>Saladcaster can run every morning at 07:00 by itself, even if the app is closed. It's set up as a normal
+        Windows scheduled task: it runs on battery, wakes the computer from sleep, and catches up if 07:00 was
+        missed. You can switch it off in Settings.</p>
+
+      <h2 id="settings">Settings</h2>
+      <ul>
+        <li><strong>Keep my packs up to date:</strong> install updated packs automatically when the app opens
+          (each still checked against our signature).</li>
+        <li><strong>Tell me when something matters:</strong> off unless you switch it on, and then at most one
+          Windows notification a day, about something your packs found.</li>
+        <li><strong>The AI helper:</strong> set up, switch on or off, and choose the model.</li>
+      </ul>
+
+      <h2 id="updates">Updates</h2>
+      <p>When a new version of the app is ready, Saladcaster offers it the next time it opens. New packs appear in the
+        Pack library, and the overview mentions them.</p>
+
+      <h2 id="help">Help</h2>
+      <p>Email <a href="mailto:support@optionalsalad.com">support@optionalsalad.com</a>. How Saladcaster handles your
+        data: the <a href="/saladcaster/privacy">Saladcaster privacy policy</a>.</p>
+    </div>

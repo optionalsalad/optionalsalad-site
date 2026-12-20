@@ -14,7 +14,7 @@ const site = JSON.parse(readFileSync(join(root, 'src/site.json'), 'utf8'));
 
 // Every page: title, description, which nav item is current.
 const pages = {
-  'index.html': { title: 'Optional Salad — software for ordinary life', desc: 'Optional Salad is an independent UK software studio building calm, useful apps for everyday life. Makers of DoWeDontWe and Sonic Rooms Live.', nav: '/' },
+  'index.html': { title: 'Optional Salad — software for ordinary life', desc: 'Optional Salad is an independent UK software studio building calm, useful apps for everyday life. Makers of DoWeDontWe, Sonic Rooms Live and Saladcaster.', nav: '/' },
   'contact.html': { title: 'Contact — Optional Salad', desc: 'How to contact Optional Salad.', nav: '/contact' },
   'privacy.html': { title: 'Website privacy — Optional Salad', desc: 'How optionalsalad.com handles your data, and links to each app\'s privacy policy.', nav: '' },
   'brand.html': { title: 'Brand assets — Optional Salad', desc: 'The Optional Salad logo, colours and typeface, ready to download.', nav: '' },
@@ -23,6 +23,9 @@ const pages = {
   'sonicroomslive/phone-guide.html': { title: 'Recording with the Sonic Rooms Live phone app — the guide', desc: 'Where to put the phone, checking the level, recording a whole band session and getting it to the laptop: the Sonic Rooms Live phone app guide.', nav: '/sonicroomslive' },
   'sonicroomslive/privacy.html': { title: 'Sonic Rooms Live privacy policy — Optional Salad', desc: 'How Sonic Rooms Live handles your data. We never receive your music.', nav: '/sonicroomslive' },
   'sonicroomslive/index.html': { title: 'Sonic Rooms Live — rehearse together, wherever you are', desc: 'Sonic Rooms Live is a band rehearsal room and multitrack recorder: play live over the internet, record every take, and everyone keeps every part. Coming soon for Windows, with a phone recorder to follow.', nav: '/sonicroomslive' },
+  'saladcaster/index.html': { title: 'Saladcaster — honest forecasts, every one kept', desc: 'Saladcaster is a free forecasting app for your computer: energy prices, frost, flu, football and more, each forecast locked before the answer is known and scored after. Coming soon for Windows.', nav: '/saladcaster' },
+  'saladcaster/guide.html': { title: 'How to use Saladcaster — the guide', desc: 'Packs, reading a forecast, the honest record, the AI helper, building your own pack and watching a topic: the Saladcaster guide.', nav: '/saladcaster' },
+  'saladcaster/privacy.html': { title: 'Saladcaster privacy policy — Optional Salad', desc: 'How Saladcaster handles your data. Everything stays on your computer.', nav: '/saladcaster' },
   'dowedontwe/index.html': { title: 'DoWeDontWe — decide things together', desc: 'DoWeDontWe is a calm app for deciding things together — holidays, gifts, playlists and days out. Coming soon to Android and iPhone.', nav: '/dowedontwe' },
   'dowedontwe/privacy.html': { title: 'DoWeDontWe privacy policy — Optional Salad', desc: 'How DoWeDontWe handles your data.', nav: '/dowedontwe' },
   'dowedontwe/guide.html': { title: 'How to use DoWeDontWe — the full guide', desc: 'Every DoWeDontWe room type and feature, step by step — read it on your computer while you use the app.', nav: '/dowedontwe' },
@@ -90,6 +93,7 @@ function layout(file, body) {
       ${navLink('/', 'Home')}
       ${navLink('/dowedontwe', 'DoWeDontWe')}
       ${navLink('/sonicroomslive', 'Sonic Rooms Live')}
+      ${navLink('/saladcaster', 'Saladcaster')}
       ${navLink('/contact', 'Contact')}
     </nav>
   </header>
@@ -113,6 +117,9 @@ ${body.replace(/\s+$/, '')}
       <a href="/sonicroomslive">Sonic Rooms Live</a>
       <a href="/sonicroomslive/guide">Sonic Rooms Live guide</a>
       <a href="/sonicroomslive/privacy">Sonic Rooms Live privacy</a>
+      <a href="/saladcaster">Saladcaster</a>
+      <a href="/saladcaster/guide">Saladcaster guide</a>
+      <a href="/saladcaster/privacy">Saladcaster privacy</a>
       <a href="/brand">Brand assets</a>
     </nav>
   </footer>
