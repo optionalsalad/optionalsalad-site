@@ -21,6 +21,7 @@ const pages = {
   '404.html': { title: 'Page not found — Optional Salad', desc: 'This page does not exist.', nav: '' },
   'sonicroomslive/guide.html': { title: 'How to use Sonic Rooms Live — the guide', desc: 'Getting started, Solo, playing and recording with your band, the library, mixing, keyboard shortcuts and help: the Sonic Rooms Live guide.', nav: '/sonicroomslive' },
   'sonicroomslive/phone-guide.html': { title: 'Recording with the Sonic Rooms Live phone app — the guide', desc: 'Where to put the phone, checking the level, recording a whole band session and getting it to the laptop: the Sonic Rooms Live phone app guide.', nav: '/sonicroomslive' },
+  'sonicroomslive/delete-account.html': { title: 'Delete your Sonic Rooms Live account — Optional Salad', desc: 'How to delete your Sonic Rooms Live account, in the app or by email, and what is deleted.', nav: '/sonicroomslive' },
   'sonicroomslive/privacy.html': { title: 'Sonic Rooms Live privacy policy — Optional Salad', desc: 'How Sonic Rooms Live handles your data. We never receive your music.', nav: '/sonicroomslive' },
   'sonicroomslive/index.html': { title: 'Sonic Rooms Live — rehearse together, wherever you are', desc: 'Sonic Rooms Live is a band rehearsal room and multitrack recorder: play live over the internet, record every take, and everyone keeps every part. Coming soon for Windows, with a phone recorder to follow.', nav: '/sonicroomslive' },
   'saladcaster/index.html': { title: 'Saladcaster — honest forecasts, every one kept', desc: 'Saladcaster is a free forecasting app for your computer: energy prices, frost, flu, football and more, each forecast locked before the answer is known and scored after. Coming soon for Windows.', nav: '/saladcaster' },
@@ -117,6 +118,7 @@ ${body.replace(/\s+$/, '')}
       <a href="/sonicroomslive">Sonic Rooms Live</a>
       <a href="/sonicroomslive/guide">Sonic Rooms Live guide</a>
       <a href="/sonicroomslive/privacy">Sonic Rooms Live privacy</a>
+      <a href="/sonicroomslive/delete-account">Delete a Sonic Rooms Live account</a>
       <a href="/saladcaster">Saladcaster</a>
       <a href="/saladcaster/guide">Saladcaster guide</a>
       <a href="/saladcaster/privacy">Saladcaster privacy</a>
