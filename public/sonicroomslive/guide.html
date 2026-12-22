@@ -51,6 +51,7 @@
           <li><a href="#midi-keyboard">MIDI keyboard</a></li>
           <li><a href="#foot-switch-and-controllers">Foot-switch and controllers</a></li>
           <li><a href="#setlists">Setlists</a></li>
+          <li><a href="#song-sheets">Song sheets</a></li>
           <li><a href="#harmonies">Harmonies</a></li>
           <li><a href="#two-mics-in-one-room">Two mics in one room</a></li>
           <li><a href="#the-library">The library</a></li>
@@ -60,6 +61,8 @@
           <li><a href="#lower-delay">Lower delay</a></li>
           <li><a href="#undo">Undo</a></li>
           <li><a href="#updates">Updates</a></li>
+          <li><a href="#local-ai">Local AI</a></li>
+          <li><a href="#deleting-your-account">Deleting your account</a></li>
           <li><a href="#help-and-reports">Help and reports</a></li>
         </ol>
       </nav>
@@ -95,6 +98,7 @@
         <li><strong>A bandmate is "here" but never connects?</strong> Nearly always a firewall. On both computers: Start › <strong>Allow an app through Windows Firewall</strong> › <strong>Change settings</strong> › tick <strong>Private</strong> and <strong>Public</strong> for every <strong>sonic_rooms_live.exe</strong> › <strong>OK</strong>, then leave the rehearsal and go to it again. The app says so itself after 45 seconds. Work laptops and VPNs often block it whatever you do: use a home computer.</li>
         <li>The <strong>Room</strong> tab shows who's there and each player's delay. Green is good. If the sound breaks up, a network cable instead of Wi-Fi (at either end) usually fixes it.</li>
         <li>Hold <strong>Talk</strong> (or <strong>T</strong> on the keyboard) to speak to the band on your talk mic. The <strong>Chat</strong> tab is for typing.</li>
+        <li><strong>Band chat, between rehearsals:</strong> <strong>Chat</strong> on a band in <strong>Settings › Account › Your bands</strong>, or <strong>Band chat</strong> in the band's menu in Band mode (its name along the top). Messages wait for anyone who's offline and reach the phone app too. They're locked with the band's key before they leave your computer, so only the band can read them: we keep only scrambled text, and only for 90 days. Right-click a message of yours to delete it for everyone; <strong>Report…</strong> sends us messages you choose. When someone leaves, the band gets a new key: your computer still reads older messages, but someone who joins later sees those as locked.</li>
       </ul>
 
       <h2 id="recording-a-take-together">Recording a take together</h2>
@@ -172,6 +176,23 @@
         <li>The <strong>Set</strong> tab (beside Library): <strong>New setlist</strong>, then open the take each song should play (its version) and press <strong>Add the open take</strong>. Drag the ⠿ to put them in order; × takes one off (the take stays in the library). The ⋮ renames or deletes a setlist, or makes another.</li>
         <li><strong>Start the set</strong> opens the first song's take, ready to play from the top (its tempo and click with it). <strong>Next song</strong> and <strong>Previous</strong> move along the list: or press <strong>Page Down</strong> and <strong>Page Up</strong>, or set a foot-switch to them (<strong>Settings › You</strong>). The song playing is lit, and clicking any song goes straight to it.</li>
         <li>Solo and each band have their own setlists, kept with that library. In a band room, whoever leads the room moves through the set.</li>
+      </ul>
+
+      <h2 id="song-sheets">Song sheets</h2>
+      <p>Everything the band needs to know about a song, in one place: the <strong>Song</strong> tab, for the song of the open take.</p>
+      <ul>
+        <li>Set where the song's at: <strong>Maybe</strong>, <strong>Working on</strong>, <strong>In the set</strong>, <strong>Put aside</strong> or <strong>Not for us</strong>.</li>
+        <li><strong>Next time</strong>: what to work on at the next rehearsal. Type a point, tick it off when it's done; the local AI can suggest points from a session's notes and chat (see Local AI).</li>
+        <li><strong>Basics</strong>: key, tempo, time, length and arrangement. <strong>Fill in from the take</strong> copies them from the open take; change anything by typing.</li>
+        <li><strong>Who plays what</strong>: who plays and sings what on this song, and each player's setup (drop D, capo 2, which keyboard sound).</li>
+        <li><strong>To listen to</strong>: the original, the version you play, a lesson or a backing track. Paste a link from Spotify, Apple Music, YouTube or another app (the same recording in other apps too, one a line), say what it is, and for YouTube where to start. <strong>Listen</strong> opens it in your own music app, or searches for the song there if nobody added a link for it. Choose your app in <strong>Settings › You › Your music app</strong>.</li>
+        <li><strong>Charts and music</strong>: lyrics, chord charts, tab, drum or keyboard music. Add a PDF or a photo of the page, or <strong>Type a chart…</strong>, and say who it's for (or leave it for everyone). Your own charts stay yours; everyone in the band gets a copy.</li>
+        <li><strong>Lyrics and chords from the take…</strong> (on the <strong>+</strong> by Charts) drafts a chord sheet from the open take: its words (heard with <strong>Words from a recording…</strong>, from a MIDI file, or typed) with each chord above the syllable it changes on, and its sections as headings. It opens to put right before you save it, like a typed chart.</li>
+        <li><strong>Stand-in pack…</strong> makes one zip for someone filling in: the sheet as plain text, the charts, the links and the latest take's recordings.</li>
+        <li>In a band, anyone can change anything, and everyone's copy follows. <strong>Changes</strong> lists who changed what and when; <strong>Put back</strong> undoes one.</li>
+        <li><strong>The band's song book</strong> (at the top of the Song tab; <strong>Your song book</strong> in Solo) lists every song with a sheet and where it's at: pick one to see its sheet, even with no take of it yet. Type a name to start a sheet for a new song you're thinking of learning.</li>
+        <li><strong>Copy to…</strong> puts the song in your own song book (all of it), or in another band of yours: there it starts at <strong>Maybe</strong>, without who plays what, and with only the charts you added (the rest belong to whoever added them). That band gets it when you next rehearse together.</li>
+        <li>On your phone: <strong>Songs</strong> in the phone app syncs a band's song book with this computer over Wi-Fi, while Sonic Rooms Live is open here and you're signed in. The first time, this computer lets the phone into the band by itself. Changes made on the phone come here, and go on to the band when you next rehearse together.</li>
       </ul>
 
       <h2 id="harmonies">Harmonies</h2>
@@ -291,6 +312,26 @@
         <li>When a new version is out, Sonic Rooms Live says so a moment after it opens. <strong>Update now</strong> downloads it (you see how far it's got), checks it's the real one, then closes, installs it and opens again by itself: a minute or two. Your recordings, songs and settings stay as they are. <strong>Later</strong> carries on: it's then in <strong>Settings</strong> (<strong>Update now</strong>), and a gold message reminds you.</li>
         <li>It never interrupts a take: if you're recording, it waits.</li>
         <li>Checking only downloads a small file saying what the newest version is; nothing about you is sent.</li>
+      </ul>
+
+      <h2 id="local-ai">Local AI</h2>
+      <p>A small AI that runs on this computer, for two jobs. It's off until you switch it on, nothing you write leaves the computer, and nothing it suggests is saved until a person adds it. It never runs while you're in a room with anyone, playing or recording, so your sound is never affected.</p>
+      <ul>
+        <li>Switch it on in <strong>Settings › Advanced › Local AI</strong>, then press <strong>Download</strong>: the model (Qwen3 1.7B, Apache 2.0 licence, about 1.8 GB) comes once from Hugging Face and is checked against its fingerprint. <strong>Remove it</strong> takes it off again. Tick or untick each job underneath.</li>
+        <li><strong>Next time list from this session…</strong> (a session's menu in the Library) reads the session's notes on the timeline and its chat, and suggests what to work on at the next rehearsal, song by song: a part to fix, a change to try, something to learn. Each point shows the note or message it came from. Tick the ones to keep, change the words if you like, and <strong>Add</strong> puts them on the songs' sheets for the band.</li>
+        <li><strong>Next time</strong> on a song's sheet (the <strong>Song</strong> tab) is that list. Anyone can add a point, tick one off or remove it, AI or not, and everyone's copy follows.</li>
+        <li><strong>Ask the guide</strong>: the box at the top of the guide. Type a question in your own words ("Oscar says I keep cutting out") and it answers in a few sentences from the guide, with the parts it used to open. If the guide doesn't cover it, it says so. With the AI switched off, the same box searches the guide and shows the lines that match.</li>
+        <li>On a laptop an answer takes about half a minute, and a Next time list a minute or two.</li>
+        <li>It's a small model: it can miss things or word them oddly. That's why every suggestion shows where it came from and waits for you to add it.</li>
+      </ul>
+
+      <h2 id="deleting-your-account">Deleting your account</h2>
+      <ul>
+        <li><strong>Settings › Account › Delete my account…</strong> deletes your Sonic Rooms Live account. It shows what goes and what stays, and what happens to each of your bands, then asks for your password to say it's you. It can't be undone.</li>
+        <li>It deletes your account and sign-in, your name and what you play, your band chat messages, your computers' and phones' records in your bands, invites you made, and your help requests and reports with their replies.</li>
+        <li>You leave each band as you would with <strong>Leave</strong>, so the band gets a new key. A band you own with others in it goes first to the admin who's been in it longest (or, with no admin, the member who has), then you leave. A band that's only you is closed.</li>
+        <li>Everything on your computer stays: recordings, takes and song sheets are still in <strong>Music › Sonic Rooms Live</strong>, to keep or delete as you like. Parts you recorded with a band stay with the band, as agreed when you joined. If you want something you recorded removed from a band, ask the band, or email <a href="mailto:sonic@optionalsalad.com">sonic@optionalsalad.com</a> and we'll help.</li>
+        <li>The phone app has the same button, in <strong>Settings</strong>.</li>
       </ul>
 
       <h2 id="help-and-reports">Help and reports</h2>
