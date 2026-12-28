@@ -22,6 +22,7 @@
           <li><a href="#harmonies">Harmonies</a></li>
           <li><a href="#two-mics-in-one-room">Two mics in one room</a></li>
           <li><a href="#the-library">The library</a></li>
+          <li><a href="#your-devices">Your devices</a></li>
           <li><a href="#the-channel-tab">The Channel tab</a></li>
           <li><a href="#mixing-and-playback">Mixing and playback</a></li>
           <li><a href="#keyboard-shortcuts">Keyboard shortcuts</a></li>
@@ -39,6 +40,7 @@
       <ul>
         <li><strong>Use wired headphones.</strong> Through speakers, your microphone hears them and starts to ring. Bluetooth headphones add a long delay (often a fifth of a second), so you'd hear everything late: the app warns you if you pick them.</li>
         <li>An audio interface with two inputs can take your instrument on one and a talk mic on the other. The talk mic only goes to the band while you hold <strong>Talk</strong>, and it's never in your recordings.</li>
+        <li>Some interfaces with more inputs (Behringer's UMC range, for one) show in Windows as pairs: "IN 1-2", "IN 3-4" and so on. Each pair records on its own, two at a time; Settings says so when it spots one. Recording all of them at once needs the interface's own driver, which a later version will use.</li>
         <li>Change any of this later in <strong>Settings</strong>. <strong>Run the sound check again</strong> goes through it from the start.</li>
       </ul>
       <p>At the top, <strong>Solo</strong> is just you, and <strong>Band</strong> is playing with others.</p>
@@ -220,6 +222,16 @@
         <li><strong>Open its folder</strong> shows the files on your computer. Everything is yours, in ordinary WAV files.</li>
       </ul>
 
+      <h2 id="your-devices">Your devices</h2>
+      <p>Use Sonic Rooms Live on more than one computer (a desktop and a laptop, say) and each keeps a full copy of your library, kept in step between them.</p>
+      <ul>
+        <li>Sign in with the same account on each. <strong>Settings › Account › Your devices</strong> lists them; a new one is let in by one you already use, the next time Sonic Rooms Live is open on both.</li>
+        <li>They sync directly with each other on the same Wi-Fi while Sonic Rooms Live is open on both, every few minutes, or straight away with <strong>Sync now</strong>. Never while you're playing, recording or in a room. Recordings never go to our servers.</li>
+        <li>A take recorded on one turns up on the other; a mix, notes or chords changed on one are changed on the other. Deleted on one, it's deleted on the other too, unless it was changed there since.</li>
+        <li>Changed on both before they synced? The newer version wins, and the other is kept in that take's .history folder, named after the device that replaced it, so nothing is lost.</li>
+        <li><strong>Remove</strong> takes a device you no longer use off the list: it stops syncing (your other devices get a new key it can't open). Nothing is deleted from it.</li>
+      </ul>
+
       <h2 id="the-channel-tab">The Channel tab</h2>
       <ul>
         <li><strong>Channel</strong>, the first tab on the right, shows everything about the selected channel (click its name in the desk or the timeline): wherever you are in the app, you can change it there.</li>
@@ -333,6 +345,7 @@
         <li><strong>Settings › Help › Report a problem</strong> sends us a message. We add the app's version and your version of Windows, so you don't have to. Our replies come back under <strong>My requests</strong>.</li>
         <li>To report a band member, use <strong>Report to Optional Salad…</strong> in <strong>Settings › Account › Your bands › Members</strong>. To report chat messages, use <strong>Report…</strong> in the <strong>Chat</strong> tab: you tick the messages to send, and only those go. We can't read your band's chat otherwise. Nobody is told who reported them.</li>
         <li>Or email <a href="mailto:support@optionalsalad.com">support@optionalsalad.com</a>.</li>
+        <li><strong>Settings › Help › About and licences</strong> shows which version you have, and the open-source software, fonts and sounds Sonic Rooms Live is built on, each with its licence.</li>
       </ul>
 
       <p class="meta" style="margin-top:2rem"><!-- Made by tools/guide.mjs in the Sonic Rooms Live repo from docs/GUIDE.md: change it there. -->
